@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip:*)",
+      "Bash(python3:*)",
+      "Bash(dotnet:*)",
+      "Bash(pip3 list:*)",
+      "Bash(__NEW_LINE_82d4593439bea82d__ echo \"\")"
+    ]
+  }
+}

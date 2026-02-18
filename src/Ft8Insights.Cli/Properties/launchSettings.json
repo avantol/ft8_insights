@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Ft8Insights.Cli": {
+      "commandName": "Project",
+      "commandLineArgs": "predict --band 14.074 --snr -5 --stage Report --hour 22 --grid JN49 --snrtrend 6 --elapsed 120 --avgsnr -6 --msggap 45 --msgcount 7 --wfdensity 500 --iscq true",
+      "workingDirectory": "Y:\\"
+    }
+  }
+}
